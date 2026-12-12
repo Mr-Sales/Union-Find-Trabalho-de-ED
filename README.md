@@ -2,8 +2,8 @@
 
 Projeto final da disciplina de Estrutura de Dados I (2026.2) — Ciência da Computação, UFPB.
 
-- **Aluno:** Thiago Sales
-- **Matrícula:** PREENCHER_MATRICULA
+- **Aluno:** Thiago Sales Rodrigues
+- **Matrícula:** 20250103602
 - **Professor:** Daniel Faustino Lacerda de Souza
 - **Algoritmo escolhido:** 16 — Union-Find (conjuntos disjuntos)
 
@@ -100,7 +100,7 @@ A função α(n) é a inversa de Ackermann, que cresce extremamente devagar. A c
 
 ## Vídeo de apresentação
 
-**Link:** PREENCHER_LINK_DO_VIDEO
+**Link:** (https://youtu.be/5nglnHz-6BM)
 
 ## Referências
 
